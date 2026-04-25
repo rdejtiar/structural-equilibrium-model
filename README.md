@@ -156,6 +156,7 @@ This project is licensed under the MIT License — see [LICENSE](LICENSE) for de
 
 Ricardo Dejtiar — ricardo.dejtiar@gmail.com
 
----
+## Aditional Note
+See RESEARCH_QUESTIONS.md for the model's open research questions and how they connect to the white paper
 
 *This project was developed with the assistance of large language models for structuring, drafting, and stress-testing. Intellectual direction, core hypotheses, and all editorial decisions are the author's. See the [methodological note](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6485578) in the white paper for details.*
